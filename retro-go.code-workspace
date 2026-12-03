@@ -1,0 +1,64 @@
+{
+	"folders": [
+		{
+			"path": ".",
+			"name": "Retro-Go S31"
+		}
+	],
+	"settings": {
+		"cmake.configureOnOpen": false,
+		"cmake.useCMakePresets": "always",
+		"idf.customExtraVars": {
+			"IDF_PATH": "${env:HOME}/.espressif/v6.1.1/esp-idf",
+			"IDF_TOOLS_PATH": "${env:HOME}/.espressif",
+			"IDF_PYTHON_ENV_PATH": "${env:HOME}/.espressif/python_env/idf6.1_py3.14_env"
+		},
+		"idf.buildPath": "build/idf611",
+		"clangd.arguments": [
+			"--background-index",
+			"--query-driver=**",
+			"--compile-commands-dir=${workspaceFolder}/build/idf611"
+		],
+		"cSpell.words": [
+			"apll",
+			"coleco",
+			"espressif",
+			"gnuboy",
+			"gpio",
+			"gwenesis",
+			"iram",
+			"mkfw",
+			"mkimg",
+			"MOSI",
+			"MRGC",
+			"NOINIT",
+			"newboy",
+			"newfrendo",
+			"ngpocket",
+			"nofrendo",
+			"odroid",
+			"prboom",
+			"sdmmc",
+			"sdspi",
+			"smsplusgx",
+			"snes",
+			"sram",
+			"tcpip",
+			"wrover",
+			"xtensa"
+		],
+		"files.trimTrailingWhitespace": true,
+		"files.exclude": {
+			"**/build": true,
+			"**/build-*": true
+		},
+		"files.watcherExclude": {
+			"**/build/**": true,
+			"**/build-*/**": true
+		},
+		"search.exclude": {
+			"**/build/**": true,
+			"**/build-*/**": true
+		}
+	}
+}

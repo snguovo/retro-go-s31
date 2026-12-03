@@ -1,0 +1,29 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "idf611",
+      "displayName": "ESP-IDF 6.1.1 (ESP32-S31)",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/idf611",
+      "environment": {
+        "IDF_PATH": "$penv{HOME}/.espressif/v6.1.1/esp-idf",
+        "IDF_TOOLS_PATH": "$penv{HOME}/.espressif",
+        "IDF_PYTHON_ENV_PATH": "$penv{HOME}/.espressif/python_env/idf6.1_py3.14_env",
+        "PATH": "$penv{HOME}/.espressif/python_env/idf6.1_py3.14_env/bin:$penv{HOME}/.espressif/tools/ninja/1.12.1:$penv{PATH}"
+      },
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": true,
+        "IDF_TARGET": "esp32s31",
+        "PYTHON": "$penv{HOME}/.espressif/python_env/idf6.1_py3.14_env/bin/python"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "idf611",
+      "configurePreset": "idf611"
+    }
+  ]
+}

@@ -1,11 +1,13 @@
 __pycache__/
-.DS_Store/
+.DS_Store
 .cache/
 .vscode/
 /myimage/
 build/
 /build-*/
 /*/build/
+game/
+tmp/
 
 # ESP32 build
 /partitions.bin
